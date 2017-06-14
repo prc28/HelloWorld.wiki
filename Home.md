@@ -2,26 +2,28 @@
 ## The basic code for gaming
 This as a code shows only the window where the game is to played along with captions!
 
-import pygame
+import pygame <br>
 
-pygame.init()
-display_width = 800
-display_height = 600
-black = (0,0,0)
-gameDisplay = pygame.display.set_mode((display_width, display_height))
-pygame.display.set_caption('Game')
-clock = pygame.time.Clock()
+pygame.init() <br>
+display_width = 800  <br>
+display_height = 600  <br>
+black = (0,0,0)  <br>
+gameDisplay = pygame.display.set_mode((display_width, display_height))  <br>
+pygame.display.set_caption('Game')  <br>
+clock = pygame.time.Clock() <br>
 
-def game_loop():
-	gameExit = False
-	while not gameExit:
-		for event in pygame.event.get():
-			if event.type == pygame.QUIT:
-				pygame.quit()
-				quit()
-		pygame.display.update()
-		clock.tick(120)
+def game_loop(): <br>
+	gameExit = False <br>
+	while not gameExit: <br>
+		for event in pygame.event.get(): <br>
+			if event.type == pygame.QUIT: <br>
+				pygame.quit() <br>
+				quit() <br>
+		pygame.display.update() <br>
+		clock.tick(120) <br>
 
-game_loop()
-pygame.quit()
-quit()
+game_loop() <br>
+pygame.quit() <br>
+quit() <br>
+
+### Just provide with the appropriate indentations!
